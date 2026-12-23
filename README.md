@@ -73,6 +73,26 @@ Each numbered example contains its corresponding Visual Studio solution, project
 
 Build-generated folders and temporary Visual Studio files are excluded from version control through `.gitignore`.
 
+---
+
+## Book & Video Tutorials
+
+Explore the published book and follow the video tutorials to learn AI fundamentals and practical Gemini API integration using C# and .NET.
+
+### 📖 Get the Book
+
+**AI Fundamentals and Gemini – Volume 1**
+
+[Read / Get the Book on Leanpub](https://leanpub.com/ai-fundamentals-and-gemini-vol-1)
+
+### 🎥 YouTube Tutorials
+
+Watch practical tutorials, chapter explanations, and coding walkthroughs on the official Zobish Tech YouTube channel.
+
+[Visit Zobish Tech on YouTube](https://www.youtube.com/@ZobishTech)
+
+---
+
 ## About the Book
 
 **AI Fundamentals and Gemini – Volume 1** introduces essential AI concepts and practical Gemini API integration from a developer's perspective.
